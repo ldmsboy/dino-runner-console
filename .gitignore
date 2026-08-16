@@ -1,0 +1,15 @@
+# Compilados y ejecutables de pruebas locales
+*.exe
+*.o
+*.obj
+*.log
+
+# Archivo de récord personal local
+highscore.txt
+.dino_highscore
+
+# IDEs y editores
+.vscode/
+.vs/
+*.suo
+*.user
